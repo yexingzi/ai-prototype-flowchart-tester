@@ -1,0 +1,5 @@
+{
+  "name": "AI 原型与流程测绘 (AI Prototype & Flowchart Tester)",
+  "description": "上传原型图或流程图及说明，AI 自动生成测试用例并支持导出 Excel。",
+  "requestFramePermissions": []
+}
